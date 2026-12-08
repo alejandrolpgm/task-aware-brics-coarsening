@@ -1,0 +1,14 @@
+# Shared hyperparameters for both methods.
+hidden_units: 64
+batch_size: 64
+lr: 0.001
+
+# Total training epochs. For coarsening: warmup_epochs on the atomic encoder,
+# then (epochs - warmup_epochs) on the supernode GNN.
+epochs: 100
+warmup_epochs: 15
+
+# Evaluation protocol: repeated scaffold k-fold cross-validation.
+n_folds: 5
+rep_seeds: [2000, 2001, 2002, 2003, 2004]
+model_seeds: [9, 99, 999]

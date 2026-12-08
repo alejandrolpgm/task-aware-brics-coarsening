@@ -1,0 +1,7 @@
+dataset,metric,baseline_mean,coarsening_mean,margin_type,n_pairs,mean_difference,std_difference,margin,ci90_low,ci90_high,t_lower,p_lower,t_upper,p_upper,p_equivalence,equivalent_at_alpha,decision
+BACE,AUC,0.840444,0.831654,absolute AUC points,25,-0.00879,0.021577,0.03,-0.016173,-0.001407,4.915086,2.6e-05,-8.988744,0.0,2.6e-05,True,Equivalent
+BBBP,AUC,0.865862,0.849694,absolute AUC points,25,-0.016168,0.024828,0.03,-0.024664,-0.007673,2.785572,0.005134,-9.297618,0.0,0.005134,True,Equivalent
+ClinTox,AUC,0.862698,0.830495,absolute AUC points,25,-0.032203,0.038622,0.03,-0.045419,-0.018987,-0.285208,0.611034,-8.052722,0.0,0.611034,False,Not equivalent
+HIV,AUC,0.776531,0.751069,absolute AUC points,25,-0.025462,0.01855,0.03,-0.031809,-0.019115,1.223154,0.116573,-14.949616,0.0,0.116573,False,Not equivalent
+SIDER,AUC,0.591275,0.588003,absolute AUC points,25,-0.003272,0.017446,0.03,-0.009242,0.002698,7.660136,0.0,-9.535632,0.0,0.0,True,Equivalent
+Tox21,AUC,0.761259,0.73106,absolute AUC points,25,-0.030198,0.013389,0.03,-0.03478,-0.025617,-0.07411,0.529231,-22.480097,0.0,0.529231,False,Not equivalent
